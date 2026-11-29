@@ -427,3 +427,7 @@ hysteria2://lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46fac
 hysteria2://a35c508f-4d5d-4531-842e-6e9d43c762c0@13.143.189.142:4444?security=tls&insecure=0&sni=pl3.nexfile.net#🏴‍☠️ UN | HYSTERIA2
 hysteria2://4d6b5782-4098-4a35-9033-91fee1d187a3@212.116.234.120:443/?sni=cdn.stream-cdn.ru&fm={"quicParams":{"brutalUp":"100 mbps","brutalDown":"100 mbps","congestion":"brutal"}}#🏴‍☠️ UN | HYSTERIA2
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24433?security=tls&sni=lakes.blog-forme.ru#🏴‍☠️ UN | HYSTERIA2
+hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.7.139:60111/?insecure=1&sni=Γò¼├┤Γö£ΓûôΓö¼Γò¥╬ô├╢┬ú╬ô├╢├▒Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓûôΓö£Γöé╬ô├▓┬╝Γö£Γöñ╬ô├╢┬ú╬ô├╗├┤╬ô├╢┬╝Γö£├ª╬ô├▓┬╝Γö£Γöñ╬ô├╢┬ú╬ô├▓├│╬ô├╢┬╝Γö£ΓòæΓò¼├┤Γö£ΓòóΓö¼Γò¥╬ô├╢┬╝╬ô├▓┬ÑΓò¼├┤Γö£ΓûôΓö¼Γò¥╬ô├╢┬ú╬ô├╢├▒Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓûôΓö£ΓöéΓò¼├┤Γö£ΓòóΓö¼├║╬ô├╢┬úΓö¼ΓòæΓò¼├┤Γö£ΓûôΓö¼Γò¥╬ô├╢┬ú╬ô├╢├▒Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòùΓö£ΓöñΓò¼├┤Γö£ΓòóΓö¼Γò¥╬ô├╢┬ú╬ô├▓├ª#🏴‍☠️ UN | HYSTERIA2
+hysteria2://Cqx5aT9Zux@185.200.199.179:54706?insecure=1#🏴‍☠️ UN | HYSTERIA2
+hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@89.37.192.54:443?sni=ro-87-58-205-146.sslip.io#🏴‍☠️ UN | HYSTERIA2
+hysteria2://b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01@172.232.136.76:31443?#🏴‍☠️ UN | HYSTERIA2
