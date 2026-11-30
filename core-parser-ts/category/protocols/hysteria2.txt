@@ -431,3 +431,5 @@ hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.7.139:60111/?insecure=1&
 hysteria2://Cqx5aT9Zux@185.200.199.179:54706?insecure=1#🏴‍☠️ UN | HYSTERIA2
 hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@89.37.192.54:443?sni=ro-87-58-205-146.sslip.io#🏴‍☠️ UN | HYSTERIA2
 hysteria2://b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01@172.232.136.76:31443?#🏴‍☠️ UN | HYSTERIA2
+hysteria2://d088405a-7e24-48c7-851d-5a4b48aa9e2e@asb.arlozhang.qzz.io:34473?insecure=1&sni=asb.arlozhang.qzz.io#🏴‍☠️ UN | HYSTERIA2
+hysteria2://1bd325c8-4e88-475e-b115-308998a97180@nl2.my-cdn.org:443/?sni=nl2.my-cdn.org&fm={"quicParams":{"debug":false,"congestion":"bbr","maxIdleTimeout":30,"keepAlivePeriod":10,"maxIncomingStreams":1024,"maxStreamReceiveWindow":8388608,"disablePathMTUDiscovery":false,"initStreamReceiveWindow":8388608,"maxConnectionReceiveWindow":20971520,"initConnectionReceiveWindow":20971520}}#🏴‍☠️ UN | HYSTERIA2
