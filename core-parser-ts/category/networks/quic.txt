@@ -521,3 +521,7 @@ hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@89.37.192.54:443?sni=ro-87-58-2
 hysteria2://b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01@172.232.136.76:31443?#🏴‍☠️ UN | HYSTERIA2
 hysteria2://d088405a-7e24-48c7-851d-5a4b48aa9e2e@asb.arlozhang.qzz.io:34473?insecure=1&sni=asb.arlozhang.qzz.io#🏴‍☠️ UN | HYSTERIA2
 hysteria2://1bd325c8-4e88-475e-b115-308998a97180@nl2.my-cdn.org:443/?sni=nl2.my-cdn.org&fm={"quicParams":{"debug":false,"congestion":"bbr","maxIdleTimeout":30,"keepAlivePeriod":10,"maxIncomingStreams":1024,"maxStreamReceiveWindow":8388608,"disablePathMTUDiscovery":false,"initStreamReceiveWindow":8388608,"maxConnectionReceiveWindow":20971520,"initConnectionReceiveWindow":20971520}}#🏴‍☠️ UN | HYSTERIA2
+hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#🏴‍☠️ UN | HYSTERIA2
+hy2://vpNJey@179.61.138.145:36264?obfs=salamander&obfs-password=Telegram@vpnjey&insecure=1&sni=de2.jey.cc.cd#🏴‍☠️ UN | HY2
+hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io&fp=firefox#🏴‍☠️ UN | HYSTERIA2
+hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?sni=szqbx-ru-77dc.my-fade.cloud&insecure=1&allowInsecure=1#🏴‍☠️ UN | HYSTERIA2

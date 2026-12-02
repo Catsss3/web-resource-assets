@@ -72,3 +72,4 @@ hy2://688d05790b544bf2bd6be3e7b1dc31b6@link-v1.via-x.ru:8445?obfs=salamander&obf
 hy2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#🏴‍☠️ UN | HY2
 hy2://vpNJEy@[2a0f:5707:aaf1:11a6::1]:36264?obfs=salamander&obfs-password=Telegram@vpnjey&insecure=1&sni=de2.jey.cc.cd#🏴‍☠️ UN | HY2
 hy2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=nas.aizhzo.com#🏴‍☠️ UN | HY2
+hy2://vpNJey@179.61.138.145:36264?obfs=salamander&obfs-password=Telegram@vpnjey&insecure=1&sni=de2.jey.cc.cd#🏴‍☠️ UN | HY2
