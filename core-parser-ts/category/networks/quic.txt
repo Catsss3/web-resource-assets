@@ -525,3 +525,6 @@ hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&ob
 hy2://vpNJey@179.61.138.145:36264?obfs=salamander&obfs-password=Telegram@vpnjey&insecure=1&sni=de2.jey.cc.cd#🏴‍☠️ UN | HY2
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io&fp=firefox#🏴‍☠️ UN | HYSTERIA2
 hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?sni=szqbx-ru-77dc.my-fade.cloud&insecure=1&allowInsecure=1#🏴‍☠️ UN | HYSTERIA2
+hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@48.102.229.114:443/?sni=der.substituteme.space#🏴‍☠️ UN | HYSTERIA2
+tuic://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9:8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@07579ade-tpneo0-u5ip77-duku.sj.gotochinatown.net:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=07579ade-tpneo0-u5ip77-duku.sj.gotochinatown.net#🏴‍☠️ UN | TUIC
+hysteria2://fbc6b9d3-92fe-4937-9e73-5a9a75263a9c@152.234.218.196:443?security=tls&insecure=0&sni=media.embrofree.org#🏴‍☠️ UN | HYSTERIA2
