@@ -440,3 +440,7 @@ hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@48.102.229.114:443/?sni=
 hysteria2://fbc6b9d3-92fe-4937-9e73-5a9a75263a9c@152.234.218.196:443?security=tls&insecure=0&sni=media.embrofree.org#🏴‍☠️ UN | HYSTERIA2
 hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space&path=/&allow_insecure=1#🏴‍☠️ UN | HYSTERIA2
 hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com:443?insecure=1&sni=c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com#🏴‍☠️ UN | HYSTERIA2
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0#🏴‍☠️ UN | HYSTERIA2
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#🏴‍☠️ UN | HYSTERIA2
+hysteria2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8444/?insecure=1&obfs=salamander&obfs-password=BRSoROSPGCIHlaUB&sni=vpn.local#🏴‍☠️ UN | HYSTERIA2
+hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?security=tls&obfs=salamander&alpn=h3&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&insecure=0&sni=49.12.106.247#🏴‍☠️ UN | HYSTERIA2
