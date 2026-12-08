@@ -546,3 +546,7 @@ hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&insecu
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?sni=mother-earth.fyi#🏴‍☠️ UN | HYSTERIA2
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?security=tls&sni=quick2.634570.xyz&alpn=h3#🏴‍☠️ UN | TUIC
 hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?security=tls&obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&insecure=0&sni=49.12.106.247#🏴‍☠️ UN | HYSTERIA2
+hy2://PxIE6CPCwqanLO9RUSz88f9jELFR1H5B@82.27.2.201:8444?obfs=salamander&obfs-password=s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv&sni=n-eu-oidh.amberfieldtech.com#🏴‍☠️ UN | HY2
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231&path=/#🏴‍☠️ UN | HYSTERIA2
+hysteria2://93cd9d9c-5cb8-4377-8604-0c366d424282@131.123.42.245:443?alpn=h3&fp=firefox&sni=bg.santexsaratov.com#🏴‍☠️ UN | HYSTERIA2
+hysteria2://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443?security=tls&obfs=salamander&obfs-password=QDubtywIPbBBrO05cbzysuqjcsQf66JE&insecure=0&sni=portal-702s5.tokmods.top#🏴‍☠️ UN | HYSTERIA2
