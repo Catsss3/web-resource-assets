@@ -553,3 +553,6 @@ hysteria2://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443?security=t
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#🏴‍☠️ UN | HYSTERIA2
 hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.32:443?insecure=0&sni=netherlands.b240i4.apruxdomain.site#🏴‍☠️ UN | HYSTERIA2
 hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@buch-3.turbo-tunnel.com:443/#🏴‍☠️ UN | HYSTERIA2
+hysteria2://KeEPe6sQMHPMhcquOfu2x0nDArSinU2N@31.76.21.209:443?sni=pine60.gazette.help#🏴‍☠️ UN | HYSTERIA2
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=quick2.634570.xyz#🏴‍☠️ UN | TUIC
+hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.32:443?sni=netherlands.b240i4.apruxdomain.site#🏴‍☠️ UN | HYSTERIA2
