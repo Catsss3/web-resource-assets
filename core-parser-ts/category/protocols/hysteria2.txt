@@ -470,3 +470,4 @@ hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1&sec
 hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&obfs=salamander&obfs-password=jf1hn2edhv06cp6p&insecure=0&sni=us.accuratenetworkchecker.ir#🏴‍☠️ UN | HYSTERIA2
 hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&obfs=salamander&alpn=h3&obfs-password=jf1hn2edhv06cp6p&insecure=0&sni=us.accuratenetworkchecker.ir#🏴‍☠️ UN | HYSTERIA2
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#🏴‍☠️ UN | HYSTERIA2
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0&sni=91.211.27.231#🏴‍☠️ UN | HYSTERIA2
