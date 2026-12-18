@@ -568,3 +568,6 @@ hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#🏴‍☠️ UN | HYSTERIA2
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?alpn=h3&congestion_control=bbr&allow_insecure=1&sni=quick2.634570.xyz&udp_relay_mode=native&x_toolall_mihomo=true#🏴‍☠️ UN | TUIC
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0&sni=91.211.27.231#🏴‍☠️ UN | HYSTERIA2
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231&path=/&allow_insecure=1#🏴‍☠️ UN | HYSTERIA2
+hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#🏴‍☠️ UN | HYSTERIA2
+hysteria2://nugyyys07r3jmobg@dehs5rob.easyiran.org:49279?alpn=h2,http/1.1,h3&fp=chrome&obfs=salamander&obfs-password=uc2o7jf2x4v7ftp7&security=tls&sni=dehs5rob.easyiran.org#🏴‍☠️ UN | HYSTERIA2
