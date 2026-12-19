@@ -474,3 +474,7 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0&
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231&path=/&allow_insecure=1#🏴‍☠️ UN | HYSTERIA2
 hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#🏴‍☠️ UN | HYSTERIA2
 hysteria2://nugyyys07r3jmobg@dehs5rob.easyiran.org:49279?alpn=h2,http/1.1,h3&fp=chrome&obfs=salamander&obfs-password=uc2o7jf2x4v7ftp7&security=tls&sni=dehs5rob.easyiran.org#🏴‍☠️ UN | HYSTERIA2
+hysteria2://vpNJEY@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=1&sni=de2.jey.cc.cd#🏴‍☠️ UN | HYSTERIA2
+hysteria2://vpNJEY@[2a0f:5707:aaf1:11a6::1]:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=1&sni=de2.jey.cc.cd#🏴‍☠️ UN | HYSTERIA2
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#🏴‍☠️ UN | HYSTERIA2
+hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru&path=/&allow_insecure=1#🏴‍☠️ UN | HYSTERIA2
