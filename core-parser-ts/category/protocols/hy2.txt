@@ -75,3 +75,4 @@ hy2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?obfs=salamander&obfs-p
 hy2://vpNJey@179.61.138.145:36264?obfs=salamander&obfs-password=Telegram@vpnjey&insecure=1&sni=de2.jey.cc.cd#🏴‍☠️ UN | HY2
 hy2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&sni=49.12.106.247#🏴‍☠️ UN | HY2
 hy2://PxIE6CPCwqanLO9RUSz88f9jELFR1H5B@82.27.2.201:8444?obfs=salamander&obfs-password=s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv&sni=n-eu-oidh.amberfieldtech.com#🏴‍☠️ UN | HY2
+hy2://b42d90fa667942aebc734d60@159.13.55.48:20000?obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz#🏴‍☠️ UN | HY2
