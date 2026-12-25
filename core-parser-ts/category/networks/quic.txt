@@ -584,3 +584,5 @@ hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?security=tls&sni=p
 hysteria2://0eb8aa8e7d845ff385fb1f6307c8a95a@62.60.239.64:8443?sni=vienna.allgoodvpn.su#🏴‍☠️ UN | HYSTERIA2
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&path=/#🏴‍☠️ UN | HYSTERIA2
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?sni=quick2.634570.xyz&congestion_control=cubic&udp_relay_mode=native&alpn=h3#🏴‍☠️ UN | TUIC
+hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com&path=/#🏴‍☠️ UN | HYSTERIA2
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?sni=la.freeguard.org#🏴‍☠️ UN | HYSTERIA2
