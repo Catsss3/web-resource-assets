@@ -485,3 +485,7 @@ hysteria2://0eb8aa8e7d845ff385fb1f6307c8a95a@62.60.239.64:8443?sni=vienna.allgoo
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&path=/#🏴‍☠️ UN | HYSTERIA2
 hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com&path=/#🏴‍☠️ UN | HYSTERIA2
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?sni=la.freeguard.org#🏴‍☠️ UN | HYSTERIA2
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@51.81.87.73:2443?sni=rs6.freeguard.org#🏴‍☠️ UN | HYSTERIA2
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?security=tls&insecure=0&sni=ma2.freeguard.org#🏴‍☠️ UN | HYSTERIA2
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@51.81.87.73:2443?sni=rs6.freeguard.org&insecure=0#🏴‍☠️ UN | HYSTERIA2
+hysteria2://...#🏴‍☠️ UN | HYSTERIA2
