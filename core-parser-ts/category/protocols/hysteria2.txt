@@ -489,3 +489,6 @@ hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@51.81.87.73:2443?sni=rs6.freegu
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?security=tls&insecure=0&sni=ma2.freeguard.org#🏴‍☠️ UN | HYSTERIA2
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@51.81.87.73:2443?sni=rs6.freeguard.org&insecure=0#🏴‍☠️ UN | HYSTERIA2
 hysteria2://...#🏴‍☠️ UN | HYSTERIA2
+hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@134.65.224.86:33000?sni=hy1.kipfel.dev#🏴‍☠️ UN | HYSTERIA2
+hysteria2://Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0@85.204.107.181:8080?insecure=1&sni=hopp-romania-new.roxa.org#🏴‍☠️ UN | HYSTERIA2
+hysteria2://adb7d51a-d23f-4ba4-8cd0-a080fc18ae47@135.181.137.187:8443/?sni=va.stream-room.com&fm={"quicParams":{"brutalUp":"2000 mbps","brutalDown":"2000 mbps","congestion":"brutal","maxIdleTimeout":20,"keepAlivePeriod":10}}#🏴‍☠️ UN | HYSTERIA2
