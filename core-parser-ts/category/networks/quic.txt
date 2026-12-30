@@ -598,3 +598,6 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?allow_insec
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=1#🏴‍☠️ UN | HYSTERIA2
 tuic://c6898f49-359a-4211-b2f2-dad8af91ecf8:bcbc51ba0a32e30cfd675ebfe9116db2@179.254.94.184:8444?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=www.bing.com&allowInsecure=1#🏴‍☠️ UN | TUIC
 hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733/?sni=qq.edgeo.site&insecure=1#🏴‍☠️ UN | HYSTERIA2
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&security=tls&sni=api.push.apple.com&allowInsecure=true#🏴‍☠️ UN | HYSTERIA2
+hysteria2://vpnjeY@179.61.138.145:36264?obfs=salamander&obfs-password=Telegram@vpnjey&security=tls&sni=de2.jey.cc.cd&allowInsecure=true#🏴‍☠️ UN | HYSTERIA2
+hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.7.139:60111?insecure=1&sni=bing.com&path=/#🏴‍☠️ UN | HYSTERIA2
